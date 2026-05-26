@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Car Rental - Premium Self-Drive Cars in Delhi</title>
+    <meta name="description" content="Rent premium self-drive cars in Delhi with Velocity Car Rental. Choose from a wide range of SUVs, Sedans, and Hatchbacks.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" style="flex-direction: column; align-items: flex-start; gap: 0;">
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="fa-solid fa-gauge-high"></i> VELOCITY
+                </div>
+                <span style="font-size: 0.7rem; color: var(--primary); letter-spacing: 3px; margin-left: 2rem; font-weight: 500; margin-top: -2px;">CAR RENTAL</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#fleet">Fleet</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline">Log In</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+                <div class="mobile-menu-icon" id="mobile-menu-icon">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Experience the Thrill of the Drive.</h1>
+            <p class="hero-subtitle" style="font-weight: 700; color: #FFD700; letter-spacing: 0.5px; font-size: 1.3rem;">Premium self-drive car rentals in Delhi NCR.</p>
+            
+            <!-- Booking Widget -->
+            <div class="booking-widget glass">
+                <form id="booking-form">
+                    <div class="form-group">
+                        <select id="pickup-city" required>
+                            <option value="delhi">Delhi</option>
+                            <option value="noida">Noida</option>
+                            <option value="greater-noida">Greater Noida</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pickup-date"><i class="fa-regular fa-calendar-days"></i> Pickup</label>
+                        <input type="datetime-local" id="pickup-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dropoff-date"><i class="fa-regular fa-calendar-check"></i> Dropoff</label>
+                        <input type="datetime-local" id="dropoff-date" required>
+                    </div>
+                    <div class="form-group btn-group">
+                        <button type="submit" class="btn btn-primary btn-block">Find Cars</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-container">
+            <h2 class="section-title">How It <span class="highlight">Works</span></h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>1. Book Online</h3>
+                    <p>Choose your preferred car and select your dates from our easy-to-use app or website.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-key"></i></div>
+                    <h3>2. Unlock & Drive</h3>
+                    <p>Unlock the car via our app, inspect the vehicle, and start your journey instantly.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                    <h3>3. Return</h3>
+                    <p>Drop off the car at the designated location once your trip is completed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="fleet" class="fleet">
+        <div class="section-container">
+            <h2 class="section-title">Our Premium <span class="highlight">Fleet</span></h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Cars</button>
+                <button class="filter-btn" data-filter="suv">SUVs</button>
+                <button class="filter-btn" data-filter="sedan">Sedans</button>
+                <button class="filter-btn" data-filter="hatchback">Hatchbacks</button>
+            </div>
+            
+            <div class="fleet-grid">
+                <!-- Creta Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper">
+                        <img src="assets/images/creta.png" alt="Hyundai Creta" class="car-image">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Hyundai Creta</h3>
+                            <span class="car-price">₹3,499 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 5 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Petrol</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Hyundai Creta" data-price="₹3,499/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Venue Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper">
+                        <img src="assets/images/venue.png" alt="Hyundai Venue" class="car-image">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Hyundai Venue</h3>
+                            <span class="car-price">₹2,999 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 5 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Petrol</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Hyundai Venue" data-price="₹2,999/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Baleno Card -->
+                <div class="car-card glass-dark" data-category="hatchback">
+                    <div class="car-image-wrapper" style="background: linear-gradient(to bottom, #f0f0f0 0%, #b0b0b0 50%, #1F2833 100%); border-radius: 10px; overflow: hidden;">
+                        <img src="assets/images/suzuki-baleno.png" alt="Maruti Suzuki Baleno" class="car-image" style="object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5));">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Maruti Suzuki Baleno</h3>
+                            <span class="car-price">₹2,499 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 5 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Petrol</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Maruti Suzuki Baleno" data-price="₹2,499/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Swift Card -->
+                <div class="car-card glass-dark" data-category="hatchback">
+                    <div class="car-image-wrapper" style="background: linear-gradient(to bottom, #f0f0f0 0%, #b0b0b0 50%, #1F2833 100%); border-radius: 10px; overflow: hidden;">
+                        <img src="assets/images/suzuki-swift.png" alt="Maruti Suzuki Swift" class="car-image" style="object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5));">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Maruti Suzuki Swift</h3>
+                            <span class="car-price">₹1,999 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 5 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Petrol</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Maruti Suzuki Swift" data-price="₹1,999/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Fronx Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper" style="background: linear-gradient(to bottom, #f0f0f0 0%, #b0b0b0 50%, #1F2833 100%); border-radius: 10px; overflow: hidden;">
+                        <img src="assets/images/suzuki-fronx.png" alt="Maruti Suzuki Fronx" class="car-image" style="object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5));">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Maruti Suzuki Fronx</h3>
+                            <span class="car-price">₹2,999 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 5 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Petrol</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Maruti Suzuki Fronx" data-price="₹2,999/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Thar Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper" style="border-radius: 10px; overflow: hidden; background-color: #161616;">
+                        <img src="assets/images/thar.png" alt="Mahindra Thar" class="car-image" style="object-fit: cover; width: 100%; height: 100%;">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Mahindra Thar</h3>
+                            <span class="car-price">₹4,499 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 4 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual 4x4</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Diesel</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Mahindra Thar" data-price="₹4,499/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Thar Roxx Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper" style="background: linear-gradient(to bottom, #e8eaed 0%, #c0c4cb 60%, #1F2833 100%); border-radius: 10px; overflow: hidden;">
+                        <img src="assets/images/thar-roxx.png" alt="Mahindra Thar Roxx" class="car-image" style="object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5));">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Mahindra Thar Roxx</h3>
+                            <span class="car-price">₹5,999 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 7 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual 4x4</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Diesel</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Mahindra Thar Roxx" data-price="₹5,999/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Scorpio Classic Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper" style="background: linear-gradient(to bottom, #e0e0e0 0%, #999999 50%, #1F2833 100%); border-radius: 10px; overflow: hidden;">
+                        <img src="assets/images/scorpio-classic.png" alt="Mahindra Scorpio Classic" class="car-image" style="object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5));">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Mahindra Scorpio Classic</h3>
+                            <span class="car-price">₹4,999 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 7 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Manual</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Diesel</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Mahindra Scorpio Classic" data-price="₹4,999/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Scorpio Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper" style="background: linear-gradient(to bottom, #c8c8c8 0%, #6e6e6e 50%, #1F2833 100%); border-radius: 10px; overflow: hidden;">
+                        <img src="assets/images/scorpio-n.png" alt="Mahindra Scorpio-N" class="car-image" style="object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5));">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Mahindra Scorpio-N</h3>
+                            <span class="car-price">₹5,999 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 7 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Automatic</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Diesel</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Mahindra Scorpio-N" data-price="₹5,999/day">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Fortuner Card -->
+                <div class="car-card glass-dark" data-category="suv">
+                    <div class="car-image-wrapper" style="background: linear-gradient(to bottom, #f0f0f0 0%, #b0b0b0 50%, #1F2833 100%); border-radius: 10px; overflow: hidden;">
+                        <img src="assets/images/toyota-fortuner.png" alt="Toyota Fortuner" class="car-image" style="object-fit: contain; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5));">
+                    </div>
+                    <div class="car-details">
+                        <div class="car-header">
+                            <h3>Toyota Fortuner</h3>
+                            <span class="car-price">₹6,999 <span>/day</span></span>
+                        </div>
+                        <ul class="car-features">
+                            <li><i class="fa-solid fa-user-group"></i> 7 Seats</li>
+                            <li><i class="fa-solid fa-gears"></i> Automatic</li>
+                            <li><i class="fa-solid fa-gas-pump"></i> Diesel</li>
+                        </ul>
+                        <button class="btn btn-outline btn-block book-now-btn" data-car="Toyota Fortuner" data-price="₹6,999/day">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="features" class="features">
+        <div class="section-container">
+            <h2 class="section-title">Why Choose <span class="highlight">Velocity?</span></h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-road"></i></div>
+                    <div class="feature-text">
+                        <h4>Unlimited Kilometers</h4>
+                        <p>Drive as much as you want. We don't put a limit on your journey.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="feature-text">
+                        <h4>Zero Security Deposit</h4>
+                        <p>Book your car without worrying about hefty upfront security deposits.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                    <div class="feature-text">
+                        <h4>24/7 Roadside Assistance</h4>
+                        <p>We are always there for you, anywhere and anytime during your trip.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-car-burst"></i></div>
+                    <div class="feature-text">
+                        <h4>Damage Protection</h4>
+                        <p>Comprehensive insurance coverage for a worry-free driving experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo" style="flex-direction: column; align-items: flex-start; gap: 0;">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i class="fa-solid fa-gauge-high"></i> VELOCITY
+                    </div>
+                    <span style="font-size: 0.7rem; color: var(--primary); letter-spacing: 3px; margin-left: 2rem; font-weight: 500; margin-top: -2px;">CAR RENTAL</span>
+                </a>
+                <p>Premium self-drive car rentals redefining your journey on the road. Fast, secure, and stylish.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fa-solid fa-phone"></i> +91 8603034363, +91 9217108718</p>
+                <p><i class="fa-solid fa-envelope"></i> velocityrentals49@gmail.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Delhi NCR</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Velocity Car Rental. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/918603034363" target="_blank" class="float-btn whatsapp-btn">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
